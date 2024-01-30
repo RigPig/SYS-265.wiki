@@ -2,6 +2,6 @@
 
 1. Configuring fw01's SNMP service 
 - On my workstation I logged into my pfSense firewall, SNMP is in the services section 
-![image](https://github.com/RigPig/SYS-265/assets/90580134/8794d8a6-fc89-4b47-8033-be2e1416b34e)
+![image](https://github.com/RigPig/SYS-265/assets/90580134/fbebb48c-5ee1-41d4-9148-e324069474be)
 - I enabled the SNMP daemon, which will allow for an interface for monitoring and managing. I also specified SNMP to use my LAN address for communication. 
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/ec5d3cea-e9a3-4d0b-97ab-0f34000bffdb)
