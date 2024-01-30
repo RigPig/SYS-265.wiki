@@ -14,7 +14,7 @@ and a functional network monitoring system are the things I am going to learn ab
 * change the hostname
 * Add a sudo user
 * Disable root SSH
-
+All of these steps have been completed with ease, I added nmon01 to my DNS server
 
 
 
