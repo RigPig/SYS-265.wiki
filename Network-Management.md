@@ -15,6 +15,8 @@ and a functional network monitoring system are the things I am going to learn ab
 * Add a sudo user
 * Disable root SSH
 All of these steps have been completed with ease, I added nmon01 to my DNS server
+3. Install SNMPD (a SNMP Server) on web01
+`sudo yum install net-snmp-utils net-snmp`
 
 
 
