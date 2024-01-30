@@ -1,0 +1,1 @@
+### Simple Network Management Protocol and a functional network monitoring system are the things I am going to learn about and study today. On my firewall device, web server device, and active directory device, I am going to install SNMP services, as well as configure a new device that will act as my network monitoring system
