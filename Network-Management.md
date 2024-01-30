@@ -17,6 +17,8 @@ and a functional network monitoring system are the things I am going to learn ab
 All of these steps have been completed with ease, I added nmon01 to my DNS server
 3. Install SNMPD (a SNMP Server) on web01
 `sudo yum install net-snmp-utils net-snmp`
+>  I am creating a new snmpd.conf file to suit the purposes I am going for
+![image](https://github.com/RigPig/SYS-265/assets/90580134/e550daeb-d7f3-4b73-baa7-04d3e7788b7e)
 
 
 
