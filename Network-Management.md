@@ -5,4 +5,6 @@ and a functional network monitoring system are the things I am going to learn ab
 - On my workstation I logged into my pfSense firewall, SNMP is in the services section 
 - I enabled the SNMP daemon, which will allow for an interface for monitoring and managing. I also specified SNMP to use my LAN address for communication. 
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/ec5d3cea-e9a3-4d0b-97ab-0f34000bffdb)
-2. Conf
+2. Configuring my network monitoring device, nmon01 
+![image](https://github.com/RigPig/SYS-265/assets/90580134/1d0094cb-ad43-4653-bed9-ba0df1de5924)
+
