@@ -7,4 +7,14 @@ and a functional network monitoring system are the things I am going to learn ab
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/ec5d3cea-e9a3-4d0b-97ab-0f34000bffdb)
 2. Configuring my network monitoring device, nmon01 
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/1d0094cb-ad43-4653-bed9-ba0df1de5924)
+- It is a CentOS VM, I am going to remind myself the setup process for repetitions sake
+*  Give it the correct network adapter, my LAN
+* Assign IP, DNS
+* Join it to my administrative domain
+* change the hostname
+* Add a sudo user
+* Disable root SSH
+
+
+
 
