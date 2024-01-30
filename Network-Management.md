@@ -21,8 +21,11 @@ All of these steps have been completed with ease, I added nmon01 to my DNS serve
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/e550daeb-d7f3-4b73-baa7-04d3e7788b7e)
 
 * enable and start the snmpd service
+
 * check the status of the snmpd service and debug any errors
 * allow port 161/udp or the snmp service through the firewall permanently
+![image](https://github.com/RigPig/SYS-265/assets/90580134/233056d5-c5e6-4bbb-b232-69586b53cbd5)
+
 * From nmon01, query web01
 
 
