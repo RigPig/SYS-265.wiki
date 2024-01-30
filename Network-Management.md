@@ -19,6 +19,10 @@ All of these steps have been completed with ease, I added nmon01 to my DNS serve
 `sudo yum install net-snmp-utils net-snmp`
 >  I am creating a new snmpd.conf file to suit the purposes I am going for
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/e550daeb-d7f3-4b73-baa7-04d3e7788b7e)
+-enable and start the snmpd service
+-check the status of the snmpd service and debug any errors
+-allow port 161/udp or the snmp service through the firewall permanently
+-From nmon01, query web01
 
 
 
