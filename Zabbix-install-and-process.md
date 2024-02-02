@@ -2,6 +2,6 @@
 
 1. Installing the Zabbix agent on wks01
 The agent will allow me to manage the server on nmon01 from a browser on my windows machine. 
-![image](https://github.com/RigPig/SYS-265/assets/90580134/a5c34eeb-b449-4656-a877-b50bb64646bf)
 
+![image](https://github.com/RigPig/SYS-265/assets/90580134/a5c34eeb-b449-4656-a877-b50bb64646bf)
 I set the server IP to that of nmon01s IP, since that is where I will be installing the zabbix server.  
