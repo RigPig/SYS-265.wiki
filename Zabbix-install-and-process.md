@@ -66,3 +66,5 @@ run the  following MySQL queries
 `flush privileges;`
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/3c42374e-b42e-4d52-a65b-c65c6698c85d)
 You should now have a database for Zabbix installation.
+
+**Step 3** Install and configure Zabbix 6.4
