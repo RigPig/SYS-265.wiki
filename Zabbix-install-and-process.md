@@ -12,4 +12,4 @@ I set the server IP to that of nmon01s IP, since that is where I will be install
 - I will run Zabbix under an apache web server. First I am going to install apache/httpd, which I have done many times.
 
 - Installing and configuring MariaDB
-** I will be using MariaDB as the database for my Zabbix installation**
+**I will be using MariaDB as the database for my Zabbix installation**
