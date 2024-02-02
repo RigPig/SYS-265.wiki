@@ -58,6 +58,9 @@ Login to MySQL shell
 run the  following MySQL queries
 
 `create database zabbix; `
+
 `grant all privileges on zabbix.* to <insertUsername>@'localhost' identified by '<insertPassword>'; `
+
 `grant all privileges on zabbix.* to <insertUsername>@'%' identified by '<insertPassword>'; `
+
 `flush privileges;`
