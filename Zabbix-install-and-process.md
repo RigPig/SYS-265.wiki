@@ -11,6 +11,24 @@ I set the server IP to that of nmon01s IP, since that is where I will be install
 
 - I will run Zabbix under an apache web server. First I am going to install apache/httpd, which I have done many times.
 
-- Installing and configuring MariaDB
+Step 1. Install and configure PHP 7.2 
 
-**I will be using MariaDB as the database for my Zabbix installation**
+Run commands below.
+
+`yum -y install epel-release`
+`sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm`
+
+Now install PHP 7.2 packages from the webtatic repository using yum.
+
+`yum -y install mod_php72w php72w-cli php72w-common php72w-devel php72w-pear php72w-gd php72w-mbstring php72w-mysql php72w-xml php72w-bcmath`
+
+After this installation completes, we need to edit the default 'php.ini' file and change some values
+
+` max_execution_time = 600`
+ `max_input_time = 600`
+ `memory_limit = 256M`
+ `post_max_size = 32M`
+ `upload_max_filesize = 16M`
+
+
+
