@@ -11,7 +11,7 @@ I set the server IP to that of nmon01s IP, since that is where I will be install
 
 - I will run Zabbix under an apache web server. First I am going to install apache/httpd, which I have done many times.
 
-Step 1. Install and configure PHP 7.2 
+**Step 1.** Install and configure PHP 7.2 
 
 Run commands below.
 
@@ -32,7 +32,7 @@ After this installation completes, we need to edit the default 'php.ini' file an
 
 Now restart the httpd service.
 
-Step 2. Install and Configure MariaDB
+**Step 2.** Install and Configure MariaDB
 
 MariaDB will be the database I use for Zabbix installation
 
