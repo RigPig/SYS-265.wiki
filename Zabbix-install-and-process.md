@@ -30,5 +30,34 @@ After this installation completes, we need to edit the default 'php.ini' file an
  `post_max_size = 32M`
  `upload_max_filesize = 16M`
 
+Now restart the httpd service.
 
+Step 2. Install and Configure MariaDB
 
+MariaDB will be the database I use for Zabbix installation
+
+Install mariadb-server using yum command below.
+
+`sudo yum -y install mariadb-server`
+
+Start the service and enable it so it launches at system boot
+
+`systemctl start mariadb`
+`systemctl enable mariadb`
+
+Run this command to configure MariaDB root password 
+
+`mysql_secure_installation`
+
+Type in your root password and press enter. Now we need to create a database for our zabbix install. 
+
+Login to MySQL shell
+
+`mysql -u root -p`
+
+run the  following MySQL queries
+
+`create database zabbix; `
+`grant all privileges on zabbix.* to <insertUsername>@'localhost' identified by '<insertPassword>'; `
+`grant all privileges on zabbix.* to <insertUsername>@'%' identified by '<insertPassword>'; `
+`flush privileges;`
