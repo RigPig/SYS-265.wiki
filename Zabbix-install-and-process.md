@@ -1,7 +1,7 @@
 ### Me and my two group mates are going to use Zabbix to monitor the networks of our environments. This wiki page is to document my process of installing and using Zabbix.
 
-1. Install the Zabbix wizard on wks01
-![image](https://github.com/RigPig/SYS-265/assets/90580134/09994954-5ce9-4ba6-855b-23db51878f4e)
-In 'services' we can see Zabbix is running
-![image](https://github.com/RigPig/SYS-265/assets/90580134/9032a3b0-86e4-4f50-b7a2-ddcbf38c3bc8)
+1. Installing the Zabbix agent on wks01
+The agent will allow me to manage the server on nmon01 from a browser on my windows machine. 
+![image](https://github.com/RigPig/SYS-265/assets/90580134/a5c34eeb-b449-4656-a877-b50bb64646bf)
 
+I set the server IP to that of nmon01s IP, since that is where I will be installing the zabbix server.  
