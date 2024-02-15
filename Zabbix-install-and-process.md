@@ -74,6 +74,7 @@ systemctl enable zabbix-server zabbix-agent httpd rh-php72-php-fpm
 - The agents need to be downloaded on any device you want to monitor with Zabbix. It is how the device is able to communicate with the Zabbix server.
 
 Install Zabbix repository
+
 rpm -Uvh https://repo.zabbix.com/zabbix/5.0/rhel/7/x86_64/zabbix-release-5.0-1.el7.noarch.rpm
 
  yum clean all
