@@ -90,6 +90,18 @@ Start Zabbix agent process (Start Zabbix agent process and make it start at syst
 systemctl restart zabbix-agent
 
 systemctl enable zabbix-agent
+***
+## Reflection and problems faced
+- The newest version of Zabbix frontend and main server were not available for our OS version. Unknown to us, we accidentally installed a proxy server, thinking it was the main server. We had to revert to a snapshot after and use an older version of zabbix.
+
+- We Messed with the config file WAY too much to troubleshoot an unknown spelling error in our previous commands. We had to go back through the config file and set the settings to default
+
+- The zabbix server was running, but on the frontend GUI the server status was off.
+
+I first checked the log files and saw a number of errors where certain resources the server was trying to bind to were denied access:
+![image](https://github.com/RigPig/SYS-265/assets/90580134/b518470d-547b-4423-b780-a3a00aac78ca)
+
+
 
 
 
