@@ -2,4 +2,7 @@
 - using netplan to configure IP
 
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/df0d2346-b786-42c3-b9e1-8056419d0c0d)
--Set 
+
+-Set hostname through cloud.cfg, manually, and hosts file
+false -> true
+![image](https://github.com/RigPig/SYS-265/assets/90580134/c2d7dc32-2dcb-4ecc-91c7-1999e0ac63f5)
