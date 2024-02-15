@@ -30,6 +30,6 @@ cloud.cfg file - false -> true
 
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/eeb34c29-50e9-4d50-a690-98e3864487db)
 
-- Someone said this fix I implemented was correlated to "trying to cure migraine with a guillotine". 👿 
+- Someone said this fix I implemented was correlated to "trying to cure migraine with a guillotine" 👿 
 
 
