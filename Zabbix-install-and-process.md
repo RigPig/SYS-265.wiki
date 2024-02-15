@@ -99,7 +99,16 @@ systemctl enable zabbix-agent
 - The zabbix server was running, but on the frontend GUI the server status was off.
 
 I first checked the log files and saw a number of errors where certain resources the server was trying to bind to were denied access:
+
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/b518470d-547b-4423-b780-a3a00aac78ca)
+
+- To fix this issue, I changed the permissions of /var/run/zabbix, and disabled SELinux, as it might have been blocking the zabbix server from binding to certain resources. After restarting the server, the GUI reports that the server is running. 
+
+- The device I was trying to monitor, windows server, didn't have access to a web browser. My workaround was using PowerShell to download the agent.
+
+![image](https://github.com/RigPig/SYS-265/assets/90580134/7c50195b-50e4-4095-8608-5fc583471fec)
+
+
 
 
 
