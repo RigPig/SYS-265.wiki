@@ -35,27 +35,27 @@ cloud.cfg file - false -> true
 ### Docker commands
 Check Docker version:
 
-Command: docker version
+Command: `docker version`
 Purpose: Verifies the installed Docker version.
 Check Docker Compose version:
 
-Command: docker-compose --version
+Command: `docker-compose --version`
 Purpose: Confirms the installed Docker Compose version.
 Add user to Docker group:
 
-Command: sudo usermod -aG docker USERNAME
+Command: `sudo usermod -aG docker USERNAME`
 Purpose: Grants the specified user access to Docker commands without requiring sudo.
 Test if Docker is working:
 
-Command: docker run hello-world
+Command: `docker run hello-world`
 Purpose: Executes a simple test container to ensure Docker functionality.
 Run the latest version of a package:
 
-Command: docker run --rm PACKAGE:latest
+Command: `docker run --rm PACKAGE:latest`
 Purpose: Launches the latest version of a package container with automatic removal upon exit.
 Run a specific container:
 
-Command: docker run NAME
+Command: `docker run NAME`
 Purpose: Starts a container with the specified name.
 
 
