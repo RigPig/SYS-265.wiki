@@ -29,3 +29,4 @@ cloud.cfg file - false -> true
 - After whatever that fix was, I can ping my AD server by hostname and it is discoverable
 
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/eeb34c29-50e9-4d50-a690-98e3864487db)
+
