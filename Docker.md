@@ -19,6 +19,6 @@ cloud.cfg file - false -> true
 - Docker can not ping any device in my domain by hostname, but other devices can ping it by hostname
 - NSlookup of ad01-kevin reveals a foreign ip of 127.0.0.53
 - here I found out about the service 'systemd-resolve'. It is  responsible for DNS resolution on linux distros.
-- I tried to edit 'resolv.conf' in /etc, but, according to an answer I found [online](https://stackoverflow.com/questions/19432026/how-do-i-edit-resolv-conf)  this file is actually replaced by a symbolic link to /etc/resolvconf/run/resolv.conf, resolvconf just dynamically 
-
+- I tried to edit 'resolv.conf' in /etc, but, according to an answer I found [online](https://stackoverflow.com/questions/19432026/how-do-i-edit-resolv-conf) 
+"Your system uses resolvconf, so the resolv.conf file is replaced by a symbolic link to /etc/resolvconf/run/resolv.conf and resolvconf dynamically generated the file"
 
