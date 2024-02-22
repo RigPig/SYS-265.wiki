@@ -24,13 +24,13 @@ cloud.cfg file - false -> true
 
 - Now here I got even more confused because my system did not have either of these directory paths and files this poster talked about, but what he said generally made sense. 
 
-- I found [another post](https://askubuntu.com/questions/1012641/dns-set-to-systemds-127-0-0-53-how-to-change-permanently) where someone mentions installing a package that modifies the way in which /etc/resolv.conf is built, and editing /etc/resolvconf/resolv.conf.d/tail with the line 'nameserver 10.0.5.5 (my ad server)', this line will be added to the end of /run/resolvconf/resolv.conf at boot, abnd /etc/resolv.con will now be a symbolic link to this file from said package I installed.
+- I found [another post](https://askubuntu.com/questions/1012641/dns-set-to-systemds-127-0-0-53-how-to-change-permanently) where someone mentions installing a package that modifies the way in which /etc/resolv.conf is built, and editing /etc/resolvconf/resolv.conf.d/tail with the line 'nameserver 10.0.5.5 (my ad server)', this line will be added to the end of /run/resolvconf/resolv.conf at boot, and /etc/resolv.con will now be a symbolic link to this file from said package I installed.
 
 - After whatever that fix was, I can ping my AD server by hostname and docker01 is the first linux device in my windows domain 😄 
 
 ![image](https://github.com/RigPig/SYS-265/assets/90580134/eeb34c29-50e9-4d50-a690-98e3864487db)
 
-- Someone said this fix I implemented was correlated to "trying to cure migraine with a guillotine" 👿 
+- Someone said this fix I implemented was correlated to "trying to cure a migraine with a guillotine" 👿 
 ***
 ### Docker commands
 Check Docker version:
