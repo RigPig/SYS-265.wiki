@@ -16,10 +16,17 @@ The script ensures that root login is disabled for enhanced security.
 ***
 ### Command Rundowns
 git config --global user.name "": Specifies your identity to Git.
+
 git config --global user.email <email>: Specifies your email address to Git.
+
 git clone <repo>: Duplicates a repository to your local machine. Example: git clone https://github.com/drewwbikk/SYS265.
+
 git add: Includes a file or directory for the next commit. You can add directories using '.', individual files using their filenames, or all files in the repository using '*'.
+
 git commit: Records changes to the repository, preparing them for upload but does not upload them immediately. Example: git commit -m "commit message".
+
 git push: Uploads changes from your local repository to the remote repository.
+
 git status: Displays the status of files in your repository, indicating which ones have been modified and which ones need to be committed.
+
 git pull: Retrieves and merges changes from the remote repository into your local working directory.
