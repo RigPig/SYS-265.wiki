@@ -19,7 +19,7 @@ git config --global user.name "": Specifies your identity to Git.
 
 git config --global user.email <email>: Specifies your email address to Git.
 
-git clone <repo>: Duplicates a repository to your local machine. Example: git clone https://github.com/drewwbikk/SYS265.
+git clone <repo>: Duplicates a repository to your local machine.
 
 git add: Includes a file or directory for the next commit. You can add directories using '.', individual files using their filenames, or all files in the repository using '*'.
 
