@@ -12,6 +12,8 @@ Remove the OU
 
 Moving Items to a new OU
 ` Move-ADObject -Identity "CN=kevin.botsaris,OU=Test OU,DC=oliver,DC=local" -TargetPath "OU=Software Deploy,DC=kevin,DC=local" -PassThru`
+
 Change the specific parameters based on the item you are trying to move
 
-Searching the Event Log using Powershell
+### Searching the Event Log using Powershell
+
